@@ -1,0 +1,17 @@
+{
+  "name": "SMART LIVER",
+  "short_name": "SMART LIVER",
+  "description": "Patient-centered liver research companion",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f8",
+  "theme_color": "#17665f",
+  "icons": [
+    {
+      "src": "./smart-liver.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

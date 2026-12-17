@@ -1,0 +1,42 @@
+[
+  {
+    "id": "DEMO-001",
+    "name": "Demo Participant 001",
+    "age": 46,
+    "phone": "",
+    "enrolledOn": "2026-12-01",
+    "goalWeight": 72,
+    "currentWeight": 78.4,
+    "medicines": ["Example medicine — as prescribed"],
+    "notes": "Synthetic demonstration record",
+    "weights": [
+      {"date": "2026-12-01", "weight": 80.2},
+      {"date": "2026-12-15", "weight": 78.4}
+    ],
+    "logs": [
+      {"date": "2026-12-16", "type": "exercise", "status": "completed"},
+      {"date": "2026-12-16", "type": "medication", "status": "taken"}
+    ],
+    "queries": []
+  },
+  {
+    "id": "DEMO-002",
+    "name": "Demo Participant 002",
+    "age": 52,
+    "phone": "",
+    "enrolledOn": "2026-12-03",
+    "goalWeight": 68,
+    "currentWeight": 84.1,
+    "medicines": [],
+    "notes": "Synthetic demonstration record",
+    "weights": [
+      {"date": "2026-12-03", "weight": 84.1}
+    ],
+    "logs": [
+      {"date": "2026-12-16", "type": "diet", "status": "completed"}
+    ],
+    "queries": [
+      {"date": "2026-12-16", "message": "Demo query: request a call about an appointment."}
+    ]
+  }
+]
